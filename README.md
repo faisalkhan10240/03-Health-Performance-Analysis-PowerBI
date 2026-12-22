@@ -1,4 +1,4 @@
-# Health & Performance Tracker — Power BI Dashboard
+# Health & Performance Tracker - Power BI Dashboard
 
 ## Situation & Task
 Fitness and gym operations teams needed an interactive visual report to evaluate member workout distribution, calorie burn efficiency, heart rate intensity, and daily hydration patterns across **565 gym members** segmented by experience levels (`Beginner`, `Intermediate`, `Expert`).
@@ -17,5 +17,5 @@ Fitness and gym operations teams needed an interactive visual report to evaluate
 * **Cardiovascular & Hydration Trends:** Activity BPM remained consistently near **~143–145 BPM** against resting BPM (**~62–63 BPM**) across all routines, while members **below 40** recorded the highest average daily water intake (~2.75 L) compared to the `40–50` and `51–60` age groups.
 
 ## Repository Structure
-* `FitnessDashboard.pbix` — Power BI Desktop report file with Power Query transformations, DAX measures, and visual layout
-* `Dashboard.png` — High-resolution preview of the interactive Health & Performance Tracker
+* `FitnessDashboard.pbix` - Power BI Desktop report file with Power Query transformations, DAX measures, and visual layout
+* `Dashboard.png` - High-resolution preview of the interactive Health & Performance Tracker
