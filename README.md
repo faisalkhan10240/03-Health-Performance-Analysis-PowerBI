@@ -16,9 +16,6 @@ Fitness and gym operations teams needed an interactive visual report to evaluate
 * **Calorie Burn & Frequency Leaders:** **Cardio** achieved the highest average calorie burn (**234.98 kcal**), followed by **Yoga** (**222.77 kcal**), while **HIIT** showed the highest weekly workout frequency (**4.99 hrs/week**).
 * **Cardiovascular & Hydration Trends:** Activity BPM remained consistently near **~143–145 BPM** against resting BPM (**~62–63 BPM**) across all routines, while members **below 40** recorded the highest average daily water intake (~2.75 L) compared to the `40–50` and `51–60` age groups.
 
-## Dashboard Preview
-![Health & Performance Dashboard](Dashboard.png)
-
 ## Repository Structure
 * `FitnessDashboard.pbix` — Power BI Desktop report file with Power Query transformations, DAX measures, and visual layout
 * `Dashboard.png` — High-resolution preview of the interactive Health & Performance Tracker
